@@ -1,0 +1,12 @@
+{
+    "11": {
+        "prompt": "Se deposita $14.250 el 21 de junio al 7,3% simple anual. ¿Cuánto se acumula el 3 de noviembre siguiente?",
+        "fields": {
+            "C": 14250,
+            "i": 7.3,
+            "start": "2026-06-21",
+            "end": "2026-11-03",
+            "basis": 365
+        }
+    }
+}

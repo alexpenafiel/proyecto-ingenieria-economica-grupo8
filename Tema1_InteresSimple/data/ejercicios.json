@@ -1,0 +1,215 @@
+[
+  {
+    "id": 1,
+    "title": "Conceptos financieros",
+    "kind": "concept",
+    "prompt": "Explique interés, monto, capital y plazo.",
+    "answer": "Interés: rendimiento o costo. Monto: capital más interés. Capital: dinero inicial. Plazo: duración de la operación."
+  },
+  {
+    "id": 2,
+    "title": "Tasa de interés",
+    "kind": "concept",
+    "prompt": "Explique qué representa una tasa de interés.",
+    "answer": "Es la proporción aplicada al capital por unidad de tiempo. En las fórmulas se expresa en decimal."
+  },
+  {
+    "id": 3,
+    "title": "Simple y compuesto",
+    "kind": "concept",
+    "prompt": "¿Cuál es la diferencia entre interés simple y compuesto?",
+    "answer": "En interés simple los intereses se calculan sobre el capital inicial; en compuesto se capitalizan y generan intereses posteriores."
+  },
+  {
+    "id": 4,
+    "title": "Capital y monto",
+    "kind": "concept",
+    "prompt": "¿Qué relación existe entre capital y monto?",
+    "answer": "El monto es capital más interés. Si la tasa y el plazo son positivos, el monto supera al capital."
+  },
+  {
+    "id": 5,
+    "title": "Capital",
+    "kind": "calc",
+    "prompt": "¿Qué capital produce $3.500 de interés en 18 meses al 7,5% simple anual?",
+    "formula": "C = I / (i × n)",
+    "calc": "capital",
+    "fields": [
+      [
+        "I",
+        "Interés ($)",
+        3500
+      ],
+      [
+        "i",
+        "Tasa anual (%)",
+        7.5
+      ],
+      [
+        "n",
+        "Tiempo (meses)",
+        18
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Tiempo en días",
+    "kind": "calc",
+    "prompt": "¿En cuántos días $65.000 producen $7.000 de interés al 8,25% simple anual?",
+    "formula": "n = I / (C × i)",
+    "calc": "days",
+    "fields": [
+      [
+        "C",
+        "Capital ($)",
+        65000
+      ],
+      [
+        "I",
+        "Interés ($)",
+        7000
+      ],
+      [
+        "i",
+        "Tasa anual (%)",
+        8.25
+      ],
+      [
+        "basis",
+        "Base de días",
+        365,
+        "select"
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Tasa",
+    "kind": "calc",
+    "prompt": "¿Qué tasa simple anual produce $750 sobre $17.500 en 65 días?",
+    "formula": "i = I / (C × n)",
+    "calc": "rate",
+    "fields": [
+      [
+        "C",
+        "Capital ($)",
+        17500
+      ],
+      [
+        "I",
+        "Interés ($)",
+        750
+      ],
+      [
+        "n",
+        "Tiempo (días)",
+        65
+      ],
+      [
+        "basis",
+        "Base de días",
+        365,
+        "select"
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Duplicar capital",
+    "kind": "calc",
+    "prompt": "¿En cuánto tiempo se duplica un capital al 11,8% simple anual?",
+    "formula": "n = (M/C − 1) / i",
+    "calc": "double",
+    "fields": [
+      [
+        "i",
+        "Tasa anual (%)",
+        11.8
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Monto del préstamo",
+    "kind": "calc",
+    "prompt": "¿Cuánto se cancela a los 7 meses por un préstamo de $8.250 al 17,5% simple anual?",
+    "formula": "M = C(1 + i × n)",
+    "calc": "amount",
+    "fields": [
+      [
+        "C",
+        "Capital ($)",
+        8250
+      ],
+      [
+        "i",
+        "Tasa anual (%)",
+        17.5
+      ],
+      [
+        "n",
+        "Tiempo (meses)",
+        7
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Comparar tasas",
+    "kind": "calc",
+    "prompt": "Compare 9,76% simple anual con 2,44% trimestral.",
+    "formula": "I = C × i × n",
+    "calc": "compare",
+    "fields": [
+      [
+        "C",
+        "Capital ($)",
+        10000
+      ],
+      [
+        "n",
+        "Tiempo (años)",
+        1
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Depósito con fechas",
+    "kind": "calc",
+    "prompt": "Se deposita $14.250 el 21 de junio al 7,3% simple anual. ¿Cuánto se acumula el 3 de noviembre siguiente?",
+    "formula": "M = C(1 + i × n)",
+    "calc": "dates",
+    "fields": [
+      [
+        "C",
+        "Capital ($)",
+        14250
+      ],
+      [
+        "i",
+        "Tasa anual (%)",
+        7.3
+      ],
+      [
+        "start",
+        "Fecha inicial",
+        "2026-06-21",
+        "date"
+      ],
+      [
+        "end",
+        "Fecha final",
+        "2026-11-03",
+        "date"
+      ],
+      [
+        "basis",
+        "Base de días",
+        365,
+        "select"
+      ]
+    ]
+  }
+]

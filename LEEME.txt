@@ -1,0 +1,21 @@
+INGENIERÍA ECONÓMICA INTERACTIVA - GRUPO 8
+
+INICIO:
+Abra index.html en su navegador para ver el portal integrado.
+Desde el menú podrá ingresar a los cuatro módulos.
+
+ESTRUCTURA:
+- InteresSimplePHP: módulo de interés simple (la página index.html es la opción estática para hosting como GitHub Pages; PHP requiere servidor PHP para sus funciones de servidor).
+- Tema2_Calculadora_Modular: interés compuesto.
+- Tema3_Anualidades_Formulas_Procedimientos: anualidades.
+- gradientes_web: gradientes.
+
+PUBLICACIÓN:
+Para GitHub Pages, suba todos los archivos y carpetas manteniendo esta estructura y habilite Pages desde Settings > Pages.
+No renombre las carpetas de los módulos ni mueva sus archivos assets.
+
+NOTA:
+Esta integración agrega un portal de navegación y conserva los módulos originales. No representa una validación exhaustiva de todas las fórmulas o funcionalidades de cada ejercicio.
+
+
+Botones Página principal corregidos: cada módulo utiliza ../index.html para volver al portal raíz de PROYECTO ECONOMIA.

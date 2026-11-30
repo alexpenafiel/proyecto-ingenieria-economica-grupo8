@@ -1,0 +1,1 @@
+INSTRUCCIONES: Instale XAMPP, copie InteresSimplePHP dentro de C:\xampp\htdocs, inicie Apache y abra http://localhost/InteresSimplePHP/. No abra PHP con doble clic. El guardado de enunciados utiliza save.php y data/ediciones.json.
